@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+.grocy.env
+.DS_Store
